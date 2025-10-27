@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Note for My Important Person</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;700&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .handwriting {
+      font-family: 'Caveat', cursive;
+    }
+    .letter {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-rose-50 flex items-center justify-center min-h-screen p-4 sm:p-6 lg:p-8">
+
+  <div class="letter-container text-center">
+    <!-- Tombol buka/tutup surat -->
+    <button
+      id="toggle-btn"
+      class="open-button bg-rose-600 text-white px-6 py-3 rounded-full font-medium hover:bg-rose-700 transition mb-6"
+      onclick="toggleLetter()"
+    >
+      Open Letter
+    </button>
+
+    <!-- Isi Surat -->
+    <div class="letter bg-white rounded-lg shadow-xl max-w-2xl w-full p-8 sm:p-12 mx-auto transition-all duration-500 ease-in-out">
+      <!-- Header -->
+      <div class="text-center mb-10">
+        <h1 class="handwriting text-5xl text-rose-800">For My Important Person,</h1>
+      </div>
+
+      <!-- Message -->
+      <div class="text-gray-700 text-lg leading-relaxed space-y-6 text-left">
+        <p>Hii, makasih banget udah scan barcodenya yah, maaf banget harus ganggu waktunya hehe, gimana kabarnya? (I hope you're doing well) makasih juga atas perjuangannya di event ICD pasti capek juga kan yah, but i'm grateful u made it through, I'm pround of you!!!.</p>
+
+        <p>Dan aku minta maaf bilamana aku mengganggu waktumu fokus ke urusanmu kemarin (I realize that I am an annoying person), aku hanya ingin minta maaf dari perasaan terdalamku atas semua kesalahan yang pernah ku buat, kesalahan yang pernah aku ulangi dan yang mungkin kamu engga bisa kamu toleransi, aku minta maaf (im really want to apologize), aku salah engga bisa memahamimu selama ini, I just want to improve our relationship by improving myself without this guidance..</p>
+
+        <p>But I don't know if it's too late or not, aku rasa kamu "completely close your eyes for me", but its okay this my fault, and i repeat that, but i hurt too, karena kamu memandangku sebagai pribadi yang entah itu sama atau hampir sama dengan your ex-bf, sedangkan aku disini berniat baik untuk berubah karena kesadaranku sendiri, dengan meminta bimbinganmu, tapi apadaya diriku setelah kamu bilang capek dan engga mau (lagi) bantu aku, but its okaay this my fault dan aku harus menerima hak dan keputusanmu, dan aku tidak berharap lebih jika kamu engga mau lagi memaafkan diriku.</p>
+      </div>
+
+      <!-- Closing -->
+      <div class="mt-12 text-center">
+        <p class="handwriting text-4xl text-gray-800">I'm so incredibly sorry, you're my Important person.</p>
+        <p class="mt-4 text-gray-600">Aku hanya berjuang demi kebahagianmu, dan jika aku hanya mengganggu kebahagiaan itu, aku akan berhenti menggangumu,aku engga ngehindari kamu, dateng aja kapanpun kamu mau, yang penting kamu bahagia, dan gausah ngerasa bersalah okay, ini salahku</p>
+      </div>
+
+      <!-- Decorative Heart -->
+      <div class="flex justify-center mt-10">
+        <svg class="w-8 h-8 text-rose-300" fill="currentColor" viewBox="0 0 20 20"
+          xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd"
+            d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+            clip-rule="evenodd"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleLetter() {
+      const letter = document.querySelector('.letter');
+      const button = document.getElementById('toggle-btn');
+
+      if (letter.style.display === 'block') {
+        // Tutup surat
+        letter.style.display = 'none';
+        button.textContent = 'Open Letter';
+      } else {
+        // Buka surat
+        letter.style.display = 'block';
+        button.textContent = 'Close Letter';
+      }
+    }
+  </script>
+
+</body>
+</html>
